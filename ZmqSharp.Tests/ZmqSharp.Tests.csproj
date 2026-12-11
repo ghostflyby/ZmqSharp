@@ -13,7 +13,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="xunit.v3" Version="4.0.3"/>
+    <PackageReference Include="xunit.v3" Version="4.0.4"/>
     <!-- Registers the TRX reporter with Microsoft.Testing.Platform, which the
          CI `dotnet test` invocation selects. -->
     <PackageReference Include="Microsoft.Testing.Extensions.TrxReport" Version="2.5.3"/>
